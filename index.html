@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robotoblox — Играй в Безумную игру</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #191b1d; color: #ffffff; }
+        
+        /* Шапка в стиле Roblox */
+        header {
+            background-color: #232527;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #393b3d;
+        }
+        .logo { font-size: 24px; font-weight: 900; letter-spacing: 1px; color: #fff; }
+        .logo span { color: #00b06f; }
+        nav a { color: #bdbebe; text-decoration: none; margin-left: 20px; font-weight: 600; }
+        nav a:hover { color: #fff; }
+
+        /* Основной блок */
+        .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+        .game-card {
+            background-color: #232527;
+            border-radius: 10px;
+            padding: 30px;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+        .game-thumb {
+            width: 340px;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid #393b3d;
+            flex-shrink: 0;
+        }
+        .game-info h1 { font-size: 28px; margin-bottom: 10px; }
+        .game-info p { color: #bdbebe; line-height: 1.5; margin-bottom: 20px; }
+        
+        /* Зелёная кнопка Play / Скачать */
+        .btn-download {
+            display: inline-block;
+            background-color: #00b06f;
+            color: #fff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 14px 36px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+        .btn-download:hover { background-color: #009e63; }
+
+        /* Блок инструкции */
+        .guide {
+            margin-top: 30px;
+            background-color: #232527;
+            border-radius: 10px;
+            padding: 25px 30px;
+        }
+        .guide h2 { margin-bottom: 15px; font-size: 20px; }
+        .guide ol { padding-left: 20px; color: #d4d4d4; line-height: 1.8; }
+        .guide code { background: #191b1d; padding: 2px 6px; border-radius: 4px; color: #00b06f; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ROBOTO<span>BLOX</span></div>
+        <nav>
+            <a href="#game">Игры</a>
+            <a href="#install">Как установить</a>
+        </nav>
+    </header>
+
+    <div class="container" id="game">
+        <div class="game-card">
+            <img src="preview.png" alt="Скриншот Безумной игры" class="game-thumb">
+            <div class="game-info">
+                <h1>Безумная игра</h1>
+                <p>Автономная сборка на патче Roblox 2022 года. Никакой регистрации и интернета — просто скачай архив, распакуй и запускай свой сервер!</p>
+                <a href="https://disk.yandex.ru/d/MCXCw5tLcEU_VA" target="_blank" class="btn-download">Скачать сборку (.zip)</a>
+            </div>
+        </div>
+
+        <div class="guide" id="install">
+            <h2>Как установить и запустить за 1 минуту:</h2>
+            <ol>
+                <li>Нажми зелёную кнопку <b>«Скачать сборку»</b>, скачай архив с Яндекс Диска и распакуй его в любую папку на диске <code>C:\</code>.</li>
+                <li>Установи <b>Python</b> (файл <code>.msix</code> из папки <code>Download</code>) — просто запусти его двойным кликом и нажми «Установить».</li>
+                <li>Зайди в <code>RFD\Source</code>, открой командную строку (впиши <code>cmd</code> в адресную строку сверху) и введи <code>py -m pip install -r requirements.txt</code>.</li>
+                <li>Запусти файл <code>start.bat</code> двойным кликом и играй!</li>
+            </ol>
+        </div>
+    </div>
+
+</body>
+</html>
